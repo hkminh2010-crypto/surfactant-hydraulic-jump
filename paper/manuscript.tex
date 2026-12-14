@@ -1,0 +1,210 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{textcomp}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\usepackage{enumitem}
+\setlist{itemsep=2pt,topsep=3pt}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf}
+\newcommand{\um}{\,\textmu m}
+
+\title{\textbf{Does the circular hydraulic jump ``see'' the equilibrium surface tension?\\[2pt]\large A thin-film model with surfactant diffusion and adsorption}}
+\author{Khac Minh Hoang\\[2pt]
+\small Independent researcher, Warsaw, Poland\\
+\small ORCID: \href{https://orcid.org/0009-0004-8109-5757}{0009-0004-8109-5757} \quad
+\small \href{mailto:hkminh2010@gmail.com}{hkminh2010@gmail.com}}
+\date{\small Preprint, version 1, December 2026. Not peer-reviewed. All results are from a numerical model, not from measurements.}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent At kitchen-sink flow rates the radius of the circular hydraulic jump is set mainly by surface tension. A surfactant lowers surface tension only after it has adsorbed, whereas the liquid film travels from the jet to the jump in about 10--15\,ms. We couple Watson's similarity solution and a Weber-number jump criterion with surfactant diffusion to a stretching and compressing interface (a Ward--Tordai problem in the frame of a surface element) and a Langmuir isotherm; variants add finite adsorption kinetics and Marangoni stress. Without surfactant the model reproduces 17 digitised jump radii of Bhagat et al.\ (2018) with mean errors of 3--9\%. With literature parameters, sodium dodecyl sulfate (SDS) equilibrates before the jump (jump radius within 0.6\% of the equilibrium-surface-tension prediction at 1\,L/min), whereas Triton X-100 behaves like clean water (within 1\%), although its equilibrium surface tension predicts a 28--35\% larger jump at the critical micelle concentration. The non-monotonic intermediate regime found with a simple kinetic model shrinks to 1--4\% once Marangoni stress is included, below typical experimental scatter. We predict that SDS (4\,mM) and Triton X-100 ($\approx$\,0.02\,mM) solutions of equal equilibrium surface tension ($\approx$\,47\,mN/m) give jump radii differing by 12--16\%, a difference that a simple experiment could resolve.
+\end{abstract}
+
+\section{Introduction}
+When a vertical liquid jet hits a horizontal plate, the liquid spreads in a thin, fast film (0.1--0.2\,mm thick) that thickens abruptly at a radius $R_j$: the circular hydraulic jump. Watson (1964) attributed the jump position to gravity and downstream conditions; Bush \& Aristoff (2003) added a surface-tension correction. Bhagat et al.\ (2018) argued that at small flow rates the jump position is set mainly by surface tension,
+\begin{equation}
+R_j \approx C\left(\frac{\rho Q^{3}}{\nu\gamma}\right)^{1/4},
+\label{eq:bhagat}
+\end{equation}
+with $C\approx0.26$--$0.29$ depending on the velocity profile (Bhagat et al.\ 2018; Bhagat, Wilson \& Linden 2021; Mallik et al.\ 2026). This interpretation is debated (Duchesne, Andersen \& Bohr 2019; Duchesne \& Limat 2022).
+
+Surfactants complicate the picture. Mallik et al.\ (2026) treat $\gamma$ as a constant. Bush \& Aristoff (2003, pp.~234--236) observed that a few drops of detergent enlarged the jump by about 20\%, but did not pursue these experiments because of the complications introduced by surface-tension gradients, leaving their influence ``as a subject for future consideration''. Stanley \& Du (2012) described a stationary ripple ring upstream of the jump in dish-detergent solutions; their model assumes equilibrium surface tension at a constant bulk concentration.
+
+To our knowledge, no study has coupled surfactant adsorption dynamics with the film flow upstream of the jump. We test the hypothesis that the jump radius is controlled not by the equilibrium surface tension alone, but by the ratio of the surfactant adsorption time to the film transit time from the jet to the jump.
+
+\section{Model}
+\subsection{Film flow}
+The surface velocity $U(r)$ and film thickness $h(r)$ follow Watson's (1964) similarity solution,
+\begin{equation}
+U(r)=\frac{A}{r^{3}+l^{3}},\qquad h(r)=\frac{\pi C_1 c^{2}\nu\,(r^{3}+l^{3})}{Q\,r},
+\end{equation}
+with $c=1.40218$ and profile constants $C_1=0.6150$, $C_2=0.4754$, $C_3=0.4000$ (computed numerically and compared with Stanley \& Du 2012). Following Bhagat et al.\ (2018), $l$ is fixed by requiring that the surface velocity equals the jet velocity at $r_{bl}=0.1833\,d_0\,\mathrm{Re}^{1/3}$, where the boundary layer reaches the free surface; for $r<r_{bl}$ the surface moves at the jet velocity.
+
+\subsection{Jump criterion}
+We use the criterion $\mathrm{We}=1$ based on the mean velocity $\bar u=C_1U$ (Mallik et al.\ 2026),
+\begin{equation}
+\frac{\rho\,(C_1U)^{2}\,h}{\gamma(r)}=1,
+\label{eq:crit}
+\end{equation}
+with the local surface tension $\gamma(r)$. Two alternatives ($\mathrm{We}$ based on $C_2$, and $1/\mathrm{We}+1/\mathrm{Fr}^2=1$) change radii by less than 10\% and do not change the conclusions.
+
+\subsection{Equation of state}
+We use the Langmuir isotherm and the corresponding equation of state,
+\begin{equation}
+\Gamma=\Gamma_\infty\frac{Kc_s}{1+Kc_s},\qquad \gamma=\gamma_0-nRT\Gamma_\infty\ln(1+Kc_s),
+\end{equation}
+where $c_s$ is the sub-surface concentration and $n=1$ for non-ionic and $n=2$ for ionic surfactants without added salt.
+
+\subsection{Surfactant transport (main variant: diffusion)}
+We follow a surface element from jet impact ($r=d_0/2$) to the jump, with $\mathrm{d}r/\mathrm{d}t=U_s(r)$. Its relative stretching rate is
+\begin{equation}
+S(r)=\frac{1}{r}\frac{\mathrm{d}(rU_s)}{\mathrm{d}r}.
+\end{equation}
+The interface stretches ($S>0$) up to about 11.5\,mm, where the element area has grown about nine-fold, and is then compressed ($S<0$) by a factor of about 2.4 before the jump. In the thin diffusion layer beneath the surface (depth $z$),
+\begin{equation}
+\frac{\partial c}{\partial t}=D\frac{\partial^2 c}{\partial z^2}+S\,z\,\frac{\partial c}{\partial z},\qquad
+\frac{\mathrm{d}\Gamma}{\mathrm{d}t}+S\,\Gamma=D\left.\frac{\partial c}{\partial z}\right|_{z=0},\qquad c(z\to\infty)=c_b .
+\end{equation}
+Attachment is taken as instantaneous ($\Gamma$ and $c_s$ always on the isotherm), the case most favourable to adsorption; a finite adsorption rate can only slow surface coverage. Two limiting initial conditions are considered: a fresh surface ($\theta_{in}=0$) and a jet saturated before impact ($\theta_{in}=\theta_{eq}$). The equations are solved by the method of lines on a stretched grid $z_j=L(j/N)^2$, $N=160$, $L=12\sqrt{D\tau_{film}}$, with BDF time integration (SciPy). The jump is the first radius at which Eq.~\eqref{eq:crit} is satisfied.
+
+\subsection{Auxiliary variants}
+\begin{itemize}
+\item \emph{Kinetics without diffusion:} $\mathrm{d}(rU_s\theta)/\mathrm{d}r=r(\theta_{eq}-\theta)/\tau_{ads}$, with Damk\"ohler number $\mathrm{Da}=\tau_{film}/\tau_{ads}$ ($\tau_{film}=14.2$\,ms in the reference case).
+\item \emph{Marangoni stress:} Kármán--Pohlhausen profile $u=A\eta+B\eta^2$ with $\mu\,\partial u/\partial z|_h=\mathrm{d}\gamma/\mathrm{d}r$. Marangoni stress then acts as surface diffusion with coefficient $D_M=hE/(4\mu)$, where $E$ is the Gibbs elasticity; the resulting boundary-value problem is solved with \texttt{solve\_bvp}.
+\end{itemize}
+
+\section{Parameters}
+Every literature value is traced to its source and page in the repository (\texttt{etap3/parametry/parametry\_surfaktantow.csv}).
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lp{6.2cm}p{6.6cm}@{}}
+\toprule
+ & SDS & Triton X-100\\
+\midrule
+$\Gamma_\infty$ [\textmu mol/m$^2$] & 3.9 (Rubio et al.\ 2026, p.~10, after Tajima et al.\ 1970) & 3.03 (Rubio et al.\ 2026, p.~10); 2.9 (Quetzeri-Santiago et al.\ 2021, p.~9)\\
+$K$ [m$^3$/mol] & 0.644, $n=2$ (own fit, see text) & 1264 (Rubio et al.\ 2026, p.~10); 1500 (Quetzeri-Santiago et al.\ 2021)\\
+CMC [mM] & 8.1 (Rubio et al.\ 2026) & 0.24 (Rubio et al.\ 2026)\\
+$D$ [m$^2$/s] & $5\times10^{-10}$ (Pierre et al.\ 2022, p.~4, after Kinoshita et al.\ 2017) & $2.6\times10^{-10}$ (Quetzeri-Santiago et al.\ 2021, p.~9); $4\times10^{-10}$ (Ritacco et al.\ 2010, p.~3)\\
+\bottomrule
+\end{tabular}
+\caption{Surfactant parameters.}
+\end{table}
+
+\noindent\textbf{SDS equation of state.} The SDS parameters quoted by Rubio et al.\ (2026), used with $n=1$, do not reproduce the data of Tajima et al.\ (1970) shown in Fig.~5a of the same paper (RMS error 10\,mN/m; $\gamma_{CMC}=30$ instead of about 38\,mN/m). Fitting $K$ with $\Gamma_\infty=3.9$\,\textmu mol/m$^2$ and $n=2$ (Na$^+$ counter-ion) gives an RMS error of 1.5\,mN/m and $\gamma_{CMC}=36.7$\,mN/m. A fit with free $\Gamma_\infty$ returned a three-fold too large $\Gamma_\infty$ and was rejected as unphysical. The data were digitised from the figure, not taken from raw tables. A temperature of 25\,\textdegree C is assumed because the sources do not state it; the liquid is water with $\rho=1000$\,kg/m$^3$, $\nu=1.002\times10^{-6}$\,m$^2$/s and $\gamma_0=72$\,mN/m.
+
+\section{Verification}
+\textbf{Model without surfactant.} The model was compared with 17 jump radii digitised from Fig.~3a of Bhagat et al.\ (2018) for water, a water--propanol mixture and an SDBS solution. The success criterion (mean absolute error below 10\% for each liquid) was fixed before the comparison (Table~\ref{tab:verif}, Fig.~\ref{fig:base}).
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Criterion & water & water--propanol & SDBS\\
+\midrule
+$\mathrm{We}(\bar u)=1$ & 3.5\% & 2.8\% & 8.5\%\\
+$\mathrm{We}(C_2)=1$ & 4.2\% & 3.7\% & 2.9\%\\
+$1/\mathrm{We}(C_2)+1/\mathrm{Fr}^2=1$ & 4.2\% & 3.5\% & 3.0\%\\
+\bottomrule
+\end{tabular}
+\caption{Mean absolute error of the base model against Bhagat et al.\ (2018).}
+\label{tab:verif}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{EN_fig1.png}
+\caption{Base model (no surfactant) versus the measured jump radii of Bhagat et al.\ (2018), for two jump criteria.}
+\label{fig:base}
+\end{figure}
+
+\noindent\textbf{Tests of the diffusion solver.}
+(1) The classical Ward--Tordai solution for a stationary surface and a linear isotherm is reproduced with an error of $3\times10^{-4}$.
+(2) The limit $D\to\infty$ gives $R\to R_{eq}$ (difference $<10^{-4}$).
+(3) The limit $D\to0$ gives an insoluble surfactant (agreement with the kinetic variant to $3\times10^{-5}$) or clean water.
+(4) Grid convergence: about 0.05\% change between $N=80$ and $N=160$.
+The kinetic and Marangoni variants passed analogous limiting tests.
+
+\section{Results}
+\subsection{SDS: the jump is at equilibrium}
+At $Q=1$\,L/min and $d_0=2$\,mm, the jump radius for SDS (0.1--8\,mM) differs from the equilibrium radius $R_{eq}$ by $-0.6\%$ to $+0.5\%$; at 0.5\,L/min the difference reaches about 2\% (Fig.~\ref{fig:diff}a,b). The reason is a comparison of two lengths: the depth of liquid that contains enough surfactant to cover the surface, $\delta=\Gamma_{eq}/c$, is only 0.4--1.9\um, whereas diffusion reaches several micrometres during the transit. The depleted layer extends 10--14\um\ below the surface of a 165--220\um\ film. The ratio of Marangoni stress to wall shear is at most 0.04, so neglecting Marangoni stress in the main variant is consistent.
+
+\subsection{Triton X-100: the jump behaves as in clean water}
+For Triton X-100 (0.005--0.24\,mM) the jump radius is within 1\% of the clean-water radius $R_0$, i.e.\ $R_j/R_{eq}=0.94$ at 0.005\,mM and 0.78 at the CMC (Fig.~\ref{fig:diff}c). The result is robust: changing $D$ from $10^{-10}$ to $10^{-9}$\,m$^2$/s shifts the radius by less than 1\%, changing the initial surface state by at most 1\%, and changing the set of $\Gamma_\infty$, $K$ by at most 0.5\%. The cause is the depletion length $\delta=\Gamma/c\approx13$--600\um, much larger than the diffusion reach during the transit. Quetzeri-Santiago et al.\ (2021, pp.~9--10) make a similar estimate and take the dynamic surface tension of Triton solutions at about 0.5\,ms to be that of water.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{EN_fig2.png}
+\caption{Diffusion model. (a) SDS: jump radius relative to the equilibrium-$\gamma$ prediction for three flow rates and two initial surface states. (b) SDS: absolute jump radius, model versus equilibrium. (c) Triton X-100: jump radius relative to the equilibrium prediction for three diffusion coefficients; the curves coincide with clean water.}
+\label{fig:diff}
+\end{figure}
+
+\subsection{Intermediate regime and Marangoni stress}
+In the kinetic variant without diffusion and without Marangoni stress, $R_j(\mathrm{Da})$ is non-monotonic: for $\mathrm{Da}\approx1$--30, compression of the interface before the jump makes the local $\gamma$ lower than $\gamma_{eq}$ and the jump overshoots $R_{eq}$ by 9--12\%. With Marangoni stress this overshoot falls to 3--4\%, and to at most 1.4\% with an alternative condition at the jump. Marangoni stress acts as additional friction and moves the jump inwards ($-4$ to $-6\%$ at $\mathrm{Da}=1$). Because the result for $\mathrm{Da}\approx1$--30 depends on the unknown condition at the jump, we do not claim that the non-monotonic regime is measurable.
+
+\subsection{Qualitative comparison with Stanley \& Du (2012)}
+With increasing dish-detergent concentration, the jump radius in Stanley \& Du (2012, Fig.~3) grows from 2.65 to 3.00\,cm (Fig.~\ref{fig:sd}a). In their geometry (7.2\,mm tube, 3\,cm jump, $Q\approx1.4$\,L/min) gravity is negligible ($1/\mathrm{Fr}^2\approx0.005$), so the criterion of Eq.~\eqref{eq:crit} applies. The equilibrium-$\gamma$ model predicts the correct direction (Fig.~\ref{fig:sd}b); the diffusion model implies that such an increase requires a fast surfactant. A quantitative comparison is impossible because the surface tension and flow rate of the solutions are not reported. The model does not address the ripple ring or the initial decrease of the radius at the first dose, which the authors regard as uncertain.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{EN_fig3.png}
+\caption{(a) Jump radius digitised from Stanley \& Du (2012, Fig.~3). (b) Response of the equilibrium-$\gamma$ model to a reduction of $\gamma$ in their geometry (parameter scan).}
+\label{fig:sd}
+\end{figure}
+
+\section{Discussion}
+\textbf{Testable prediction.} At equal equilibrium surface tension $\gamma\approx47$\,mN/m (SDS 4\,mM; Triton X-100 $\approx$\,0.02\,mM according to the isotherm of Rubio et al.\ 2026), the model predicts $R_j/R_0\approx1.13$ for SDS (1\,L/min, 2\,mm nozzle) to 1.16 (geometry of Stanley \& Du), and $R_j/R_0\approx1.00$ for Triton X-100. A formula based on $\gamma$ alone predicts the same radius for both. Measuring the radius to 2--3\% would discriminate.
+
+\textbf{What makes a surfactant ``fast''.} The key parameter is the depletion length $\delta=\Gamma_{eq}/c$ compared with the diffusion reach $\sqrt{D\tau_{film}}$, rather than the attachment rate constant $k_a$.
+
+\textbf{Limitations.}
+(1) Instantaneous attachment: the conclusion for Triton X-100 is therefore robust, while the effect for SDS may be underestimated.
+(2) The $\mathrm{We}=1$ criterion is debated in the literature.
+(3) The region downstream of the jump and the ripple ring of Stanley \& Du are not modelled.
+(4) Only concentrations below the CMC (no micelles) are considered.
+(5) The SDS equation of state is our own fit to digitised data.
+(6) No published experiment with surfactant reports concentration, surface tension and flow rate together, so no quantitative test was possible.
+(7) This work has not been peer-reviewed.
+
+\section{Conclusions}
+\begin{enumerate}
+\item A thin-film model with surfactant diffusion predicts two limiting behaviours: a fast surfactant (SDS) gives a jump consistent with the equilibrium surface tension; a slow surfactant (Triton X-100) gives a jump as in clean water despite its lower equilibrium surface tension.
+\item Marangoni effects and the non-monotonic intermediate regime are small ($\le4\%$) in the cases studied.
+\item The model gives a simple, testable prediction for an SDS/Triton X-100 pair at equal equilibrium surface tension.
+\end{enumerate}
+
+\section*{Code and data availability}
+Code (Python: NumPy, SciPy, Matplotlib), digitised data, results and the dated research log are available at \url{https://github.com/hkminh2010-crypto/surfactant-hydraulic-jump} and are archived on Zenodo (see the related-works link of this record). Licence: MIT. Reports and the research log are in Polish.
+
+\section*{Use of AI tools}
+The research question, model, analyses, code and manuscript text were developed with substantial assistance from an AI system (Claude, Anthropic). The author chose among the proposed directions (including the surfactants studied), approved the decisions recorded in the research log, and takes full responsibility for the content. Literature values were checked against the original articles; sources and page numbers are listed in the repository. AI tools are not listed as authors.
+
+\small
+\section*{References}
+\begin{enumerate}[leftmargin=*,label={}]
+\item Bhagat, R.\,K., Jha, N.\,K., Linden, P.\,F., Wilson, D.\,I. (2018). On the origin of the circular hydraulic jump in a thin liquid film. \emph{J. Fluid Mech.} 851, R5. arXiv:1712.04255.
+\item Bhagat, R.\,K., Wilson, D.\,I., Linden, P.\,F. (2021). Experimental evidence for surface tension origin of the circular hydraulic jump. arXiv:2010.04107.
+\item Bush, J.\,W.\,M., Aristoff, J.\,M. (2003). The influence of surface tension on the circular hydraulic jump. \emph{J. Fluid Mech.} 489, 229--238.
+\item Duchesne, A., Andersen, A., Bohr, T. (2019). Surface tension and the origin of the circular hydraulic jump in a thin liquid film. \emph{Phys. Rev. Fluids} 4, 084001.
+\item Duchesne, A., Limat, L. (2022). Circular hydraulic jumps: where does surface tension matter? \emph{J. Fluid Mech.} arXiv:2112.09538.
+\item Kinoshita, K., Parra, E., Needham, D. (2017). Adsorption of ionic surfactants at microscopic air--water interfaces using the micropipette interfacial area-expansion method. \emph{J. Colloid Interface Sci.} 504, 765--779.
+\item Mallik, A.\,K., Jasak, H., Wilson, D.\,I., Linden, P.\,F., Bhagat, R.\,K. (2026). An experimental and numerical study of the circular hydraulic jump. arXiv:2609.22403.
+\item Pierre, J., Poujol, M., Séon, T. (2022). Influence of surfactant concentration on drop production by bubble bursting. arXiv:2202.04570.
+\item Quetzeri-Santiago, M.\,A., Hunter, I.\,W., van der Meer, D., Fernandez Rivas, D. (2021). Impact of a microfluidic jet onto a pendant droplet. arXiv:2105.12361.
+\item Ritacco, H., Langevin, D., Diamant, H., Andelman, D. (2010). Dynamic surface tension of aqueous solutions of ionic surfactants: role of electrostatics. arXiv:1008.1230.
+\item Rubio, M., Rodríguez-Aparicio, S., Montanero, J.\,M., Herrada, M.\,A. (2026). Interface pinch-off in the presence of a soluble surfactant. arXiv:2605.03504.
+\item Stanley, P., Du, X. (2012). Modifications to the behavior of a circular hydraulic jump in the presence of a soluble surfactant. IPCSIT 33, 7--12.
+\item Tajima, K., Muramatsu, M., Sasaki, T. (1970). Radiotracer studies on adsorption of surface active substance at aqueous surface. I. \emph{Bull. Chem. Soc. Jpn.} 43, 1991--1998.
+\item Ward, A.\,F.\,H., Tordai, L. (1946). Time-dependence of boundary tensions of solutions. \emph{J. Chem. Phys.} 14, 453.
+\item Watson, E.\,J. (1964). The radial spread of a liquid jet over a horizontal plane. \emph{J. Fluid Mech.} 20, 481--499.
+\end{enumerate}
+\end{document}

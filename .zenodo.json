@@ -1,7 +1,7 @@
 {
   "title": "surfactant-hydraulic-jump: a thin-film model of the circular hydraulic jump with surfactant diffusion and adsorption (code, data and research log)",
   "upload_type": "software",
-  "description": "<p><b>Status:</b> early-stage student research, model results only, not peer-reviewed. Comments are welcome.</p><p>Python code, literature-derived parameters and a dated research log for a thin-film model of the circular hydraulic jump in which a surfactant must diffuse to and adsorb at a stretching and compressing interface during the ~10&ndash;15 ms the liquid needs to reach the jump. The flow follows Watson's (1964) similarity solution, the jump uses the surface-tension criterion of Bhagat et al. (2018), and surfactant transport is solved as a Ward&ndash;Tordai problem in the frame of a surface element (main variant), with finite-kinetics and Marangoni-stress variants.</p><p><b>Main model result:</b> with literature parameters, SDS behaves as a fast surfactant (jump radius within ~0.6% of the equilibrium-surface-tension prediction at 1 L/min), while Triton X-100 behaves as a slow surfactant (jump within ~1% of clean water). At equal equilibrium surface tension (~47 mN/m) the model predicts that SDS enlarges the jump by ~12&ndash;16% relative to water while Triton X-100 leaves it unchanged.</p><p><b>Limitations:</b> instantaneous attachment kinetics; the jump criterion is debated in the literature; the SDS equation of state is our own fit to digitised data; concentrations below the CMC only; 25 &deg;C assumed; no experimental data set with surfactant, concentration, surface tension and flow rate together exists for comparison.</p><p><b>Use of AI tools:</b> the code, analyses, reports and text in this repository were prepared with substantial assistance from an AI assistant (Claude, Anthropic). The author chose the research direction and the surfactants studied, approved the modelling decisions recorded in the research log (DZIENNIK.md), had literature values checked against the original articles (pages are given in etap3/parametry/parametry_surfaktantow.csv) and takes responsibility for the content. AI tools are not listed as authors.</p><p>Reports and the research log are in Polish; README is in English.</p>",
+  "description": "<p>Python code, literature-derived parameters and a dated research log for a thin-film model of the circular hydraulic jump in which a surfactant must diffuse to and adsorb at a stretching and compressing interface during the ~10&ndash;15 ms the liquid needs to reach the jump. The flow follows Watson's (1964) similarity solution, the jump uses the surface-tension criterion of Bhagat et al. (2018), and surfactant transport is solved as a Ward&ndash;Tordai problem in the frame of a surface element, with finite-kinetics and Marangoni-stress variants. Without surfactant the model reproduces 17 digitised jump radii of Bhagat et al. (2018) with mean errors of 3&ndash;9%.</p><p>With literature parameters, SDS behaves as a fast surfactant (jump radius within ~0.6% of the equilibrium-surface-tension prediction at 1 L/min), while Triton X-100 behaves as a slow surfactant (jump within ~1% of clean water). At equal equilibrium surface tension (~47 mN/m) the model predicts that SDS enlarges the jump by ~12&ndash;16% relative to water while Triton X-100 leaves it unchanged. These are model results, not measurements; the work has not been peer-reviewed.</p><p>The repository contains the code for all stages (etap1&ndash;etap4), digitised data with sources and page numbers, result files, figures, the research log (DZIENNIK.md) and the manuscript source (paper/). Reports and the research log are in Polish; README and manuscript are in English. Code: https://github.com/hkminh2010-crypto/surfactant-hydraulic-jump</p><p><b>Use of AI tools.</b> The research question, model, analyses, code and text were developed with substantial assistance from an AI system (Claude, Anthropic). The author chose among the proposed directions (including the surfactants studied), approved the decisions recorded in the research log, and takes full responsibility for the content. Literature values were checked against the original articles. AI tools are not listed as authors.</p>",
   "creators": [
     {
       "name": "Hoang, Khac Minh",
@@ -23,10 +23,26 @@
   ],
   "language": "eng",
   "related_identifiers": [
-    {"identifier": "10.1017/S0022112003005159", "relation": "cites", "scheme": "doi"},
-    {"identifier": "10.1103/PhysRevFluids.4.084001", "relation": "cites", "scheme": "doi"},
-    {"identifier": "arXiv:1712.04255", "relation": "cites", "scheme": "arxiv"},
-    {"identifier": "arXiv:2609.22403", "relation": "cites", "scheme": "arxiv"}
+    {
+      "identifier": "10.1017/S0022112003005159",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1103/PhysRevFluids.4.084001",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1712.04255",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2609.22403",
+      "relation": "cites",
+      "scheme": "arxiv"
+    }
   ],
   "notes": "Contact: hkminh2010@gmail.com. A preprint describing the model is in preparation."
 }
