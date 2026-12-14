@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Source PDFs of cited papers (copyrighted – do not commit)
+*.pdf
+!docs/*.pdf
+
+# Private drafts
+maile.md

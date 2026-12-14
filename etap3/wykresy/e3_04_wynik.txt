@@ -1,0 +1,83 @@
+θ_eq=0.5 swobodny  gotowe (28 s)
+   θ_eq=0.5 rownowaga Da=  0.0464: solve_bvp: A singular Jacobian encountered when solving the collocation system.
+   θ_eq=0.5 rownowaga Da=  0.0316: solve_bvp: A singular Jacobian encountered when solving the collocation system.
+   θ_eq=0.5 rownowaga Da=  0.0215: solve_bvp: The maximum number of mesh nodes is exceeded.
+   θ_eq=0.5 rownowaga Da=  0.0147: solve_bvp: The maximum number of mesh nodes is exceeded.
+   θ_eq=0.5 rownowaga Da=    0.01: solve_bvp: The maximum number of mesh nodes is exceeded.
+θ_eq=0.5 rownowaga gotowe (71 s)
+θ_eq=0.9 swobodny  gotowe (101 s)
+   θ_eq=0.9 rownowaga Da=   0.147: solve_bvp: A singular Jacobian encountered when solving the collocation system.
+   θ_eq=0.9 rownowaga Da=     0.1: solve_bvp: A singular Jacobian encountered when solving the collocation system.
+   θ_eq=0.9 rownowaga Da=  0.0681: solve_bvp: A singular Jacobian encountered when solving the collocation system.
+   θ_eq=0.9 rownowaga Da=  0.0464: solve_bvp: A singular Jacobian encountered when solving the collocation system.
+   θ_eq=0.9 rownowaga Da=  0.0316: solve_bvp: The maximum number of mesh nodes is exceeded.
+   θ_eq=0.9 rownowaga Da=  0.0215: solve_bvp: The maximum number of mesh nodes is exceeded.
+   θ_eq=0.9 rownowaga Da=  0.0147: solve_bvp: The maximum number of mesh nodes is exceeded.
+   θ_eq=0.9 rownowaga Da=    0.01: solve_bvp: The maximum number of mesh nodes is exceeded.
+θ_eq=0.9 rownowaga gotowe (163 s)
+   θ_eq=0.99 swobodny  Da=    46.4: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 swobodny  Da=    21.5: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 swobodny  Da=    14.7: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 swobodny  Da=      10: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 swobodny  Da=    6.81: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 swobodny  Da=    4.64: solve_bvp: A singular Jacobian encountered when solving the collocation system.
+   θ_eq=0.99 swobodny  Da=    3.16: solve_bvp: A singular Jacobian encountered when solving the collocation system.
+   θ_eq=0.99 swobodny  Da=    2.15: solve_bvp: A singular Jacobian encountered when solving the collocation system.
+   θ_eq=0.99 swobodny  Da=    1.47: solve_bvp: A singular Jacobian encountered when solving the collocation system.
+   θ_eq=0.99 swobodny  Da=       1: solve_bvp: A singular Jacobian encountered when solving the collocation system.
+θ_eq=0.99 swobodny  gotowe (237 s)
+   θ_eq=0.99 rownowaga Da=    68.1: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=    46.4: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=    31.6: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=    21.5: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=    14.7: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=      10: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=    6.81: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=    4.64: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=    3.16: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=    2.15: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=    1.47: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=       1: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=   0.681: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=   0.464: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=   0.316: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=   0.215: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=   0.147: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=     0.1: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=  0.0681: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=  0.0464: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=  0.0316: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=  0.0215: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=  0.0147: γ ≤ 0: równanie stanu poza zakresem
+   θ_eq=0.99 rownowaga Da=    0.01: γ ≤ 0: równanie stanu poza zakresem
+θ_eq=0.99 rownowaga gotowe (288 s)
+
+R_eq (model całkowy) = 27.08 mm, R_0/R_eq = 0.8403
+R_j/R_eq;  Da:     100     31.6       10     3.16        1    0.316      0.1     0.01
+θ_eq=0.5 bez Marangoniego:  1.0019   1.0061   1.0222   1.0852   0.9613   0.8649   0.8474   0.8410
+θ_eq=0.5 swobodny  R     :  1.0033   1.0107   1.0285   1.0321   0.9000   0.8516   0.8435   0.8406
+                    γmin  :    36.9     34.9     31.9     30.1     45.0     64.9     69.8     71.8
+                    u_s/u_s0:   0.984    0.984    0.954    0.860    0.804    0.945    0.983    0.998
+                    S     :   0.032    0.032    0.089    0.246    0.328    0.104    0.033    0.003
+θ_eq=0.5 rownowaga R     :  1.0003   1.0049   1.0138   0.9929   0.9196   0.8777   0.8627      nan
+                    γmin  :    36.9     34.9     31.9     33.0     38.0     38.0     38.0      nan
+                    u_s/u_s0:   0.984    0.984    0.954    0.870    0.728    0.354    0.125      nan
+                    S     :   0.106    0.205    0.412    0.567    0.428    0.785    0.933      nan
+θ_eq=0.9 bez Marangoniego:  1.0052   1.0176      nan      nan   0.9046   0.8534   0.8441   0.8406
+θ_eq=0.9 swobodny  R     :  1.0095   1.0333   1.1120   1.2779   0.8681   0.8462   0.8420   0.8404
+                    γmin  :    35.0     28.5     18.5     12.3     55.2     68.1     70.8     71.9
+                    u_s/u_s0:   0.973    0.959    0.855    0.666    0.851    0.968    0.991    0.999
+                    S     :   0.053    0.079    0.254    0.500    0.259    0.061    0.018    0.002
+θ_eq=0.9 rownowaga R     :  1.0047   1.0210   1.0488   1.0071   0.9085   0.8738      nan      nan
+                    γmin  :    35.0     28.6     20.6     29.9     38.0     38.0      nan      nan
+                    u_s/u_s0:   0.973    0.959    0.862    0.768    0.630    0.296      nan      nan
+                    S     :   0.169    0.312    0.524    0.519    0.540    0.826      nan      nan
+θ_eq=0.99 bez Marangoniego:     nan      nan      nan      nan   0.8698   0.8473   0.8424   0.8405
+θ_eq=0.99 swobodny  R     :  1.1099   0.4960      nan      nan      nan   0.8434   0.8412   0.8404
+                    γmin  :     1.0      0.0      nan      nan      nan     69.9     71.4     71.9
+                    u_s/u_s0:   0.912    0.841      nan      nan      nan    0.983    0.995    0.999
+                    S     :   0.165    0.274      nan      nan      nan    0.034    0.010    0.001
+θ_eq=0.99 rownowaga R     :  1.0637      nan      nan      nan      nan      nan      nan      nan
+                    γmin  :     3.0      nan      nan      nan      nan      nan      nan      nan
+                    u_s/u_s0:   0.915      nan      nan      nan      nan      nan      nan      nan
+                    S     :   0.414      nan      nan      nan      nan      nan      nan      nan

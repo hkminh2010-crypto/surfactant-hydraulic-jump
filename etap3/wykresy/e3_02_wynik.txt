@@ -1,0 +1,22 @@
+R_eq(K1) = 29.15 mm, R_0/R_eq = 0.8366, τ_film = 14.23 ms
+
+R_j/R_eq (K1); NaN = θ ≥ 1 przed skokiem (Langmuir poza zakresem)
+θ_in  θ_eq  | Da=0.01    Da=0.1     Da=0.316   Da=1       Da=3.16    Da=10      Da=100     Da=1e+03 
+   0  0.5   |    0.8373     0.8433     0.8596     0.9404     1.0868     1.0237     1.0020     1.0002
+      γmin  |    71.8mN     70.0mN     65.5mN     47.8mN     27.2mN     31.4mN     37.1mN     37.9mN
+   0  0.9   |    0.8370     0.8402     0.8489     0.8914        nan        nan     1.0055     1.0005
+      γmin  |    71.9mN     70.9mN     68.5mN     57.7mN      nanmN      nanmN     35.5mN     37.8mN
+   0  0.99  |    0.8368     0.8386     0.8432     0.8629        nan        nan        nan     1.0030
+      γmin  |    71.9mN     71.4mN     70.1mN     64.7mN      nanmN      nanmN      nanmN     36.6mN
+  eq  0.5   |    0.8563     0.8634     0.8828     0.9959     1.0895     1.0237     1.0020     1.0002
+      γmin  |    66.4mN     64.5mN     59.7mN     38.7mN     26.5mN     31.3mN     37.1mN     37.9mN
+  eq  0.9   |    0.8474     0.8512     0.8617     0.9319        nan        nan     1.0055     1.0005
+      γmin  |    68.9mN     67.8mN     65.0mN     49.3mN      nanmN      nanmN     35.5mN     37.8mN
+  eq  0.99  |    0.8425     0.8445     0.8498     0.8757        nan        nan        nan     1.0030
+      γmin  |    70.3mN     69.7mN     68.2mN     61.4mN      nanmN      nanmN      nanmN     36.6mN
+θ_in= 0, θ_eq=0.5: max R_j/R_eq = 1.1069 przy Da = 2.15; NaN dla Da ∈ - … -
+θ_in= 0, θ_eq=0.9: max R_j/R_eq = 1.0464 przy Da = 14.7; NaN dla Da ∈ 1.467799267622069 … 10.0
+θ_in= 0, θ_eq=0.99: max R_j/R_eq = 1.0153 przy Da = 215; NaN dla Da ∈ 2.154434690031882 … 146.77992676220674
+θ_in=eq, θ_eq=0.5: max R_j/R_eq = 1.1208 przy Da = 1.47; NaN dla Da ∈ - … -
+θ_in=eq, θ_eq=0.9: max R_j/R_eq = 1.0464 przy Da = 14.7; NaN dla Da ∈ 1.467799267622069 … 10.0
+θ_in=eq, θ_eq=0.99: max R_j/R_eq = 1.0153 przy Da = 215; NaN dla Da ∈ 1.467799267622069 … 146.77992676220674

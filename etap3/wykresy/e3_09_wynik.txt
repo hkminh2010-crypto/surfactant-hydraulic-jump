@@ -1,0 +1,11 @@
+T1 Ward–Tordai: max |Γ_num − Γ_dokł|/(H c_b) = 3.4e-04 (Γ/Γ_eq przy τ = 10: num 0.8293, dokł 0.8294)
+T2 D = 1e-07: R_j/R_eq − 1 = -6.20e-05
+T2 D = 1e-06: R_j/R_eq − 1 = -1.76e-05
+T3 nierozpuszczalny: dyfuzja 24.5484 mm, 3a (Da = 0) 24.5477 mm, różnica +2.8e-05
+T4 czysta powierzchnia: dyfuzja 24.3895 mm, R_0 = 24.3888 mm, różnica +2.7e-05
+T5 zbieżność (SDS 1 mM, θ_in = 0):
+   N =  40, głębokość = 12·√(Dτ): R_j = 25.22522 mm
+   N =  80, głębokość = 12·√(Dτ): R_j = 25.24054 mm
+   N = 160, głębokość = 12·√(Dτ): R_j = 25.24828 mm
+   N =  80, głębokość =  8·√(Dτ): R_j = 25.24337 mm
+   N =  80, głębokość = 16·√(Dτ): R_j = 25.23815 mm

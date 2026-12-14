@@ -1,0 +1,6 @@
+# Tested with Python 3.13
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.8
+# only for the figure-digitisation scripts (etap2/e2_00, e2_03)
+pillow>=10.0

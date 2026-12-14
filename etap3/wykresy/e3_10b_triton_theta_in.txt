@@ -1,0 +1,5 @@
+Triton, Q=1 L/min, D=3e-10 (SKAN): R_j/R_eq dla θ_in = 0 i θ_in = θ_eq (strumień nasycony przed uderzeniem)
+c= 0.01 mM  R0/Req=0.9139  θin=0: 0.9141   θin=eq: 0.9200   (θ_eq=0.927, γ_eq=52.4 mN/m)
+c= 0.03 mM  R0/Req=0.8736  θin=0: 0.8742   θin=eq: 0.8803   (θ_eq=0.974, γ_eq=44.5 mN/m)
+c= 0.10 mM  R0/Req=0.8219  θin=0: 0.8240   θin=eq: 0.8303   (θ_eq=0.992, γ_eq=35.6 mN/m)
+c= 0.24 mM  R0/Req=0.7781  θin=0: 0.7832   θin=eq: 0.7906   (θ_eq=0.997, γ_eq=29.1 mN/m)
